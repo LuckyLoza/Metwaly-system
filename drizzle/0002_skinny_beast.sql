@@ -1,0 +1,1 @@
+ALTER TABLE `inventoryMovements` ADD `productName` varchar(255) DEFAULT '' NOT NULL;

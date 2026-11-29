@@ -1,0 +1,14 @@
+{
+  "name": "المتولي للإلكترونيات",
+  "short_name": "المتولي",
+  "description": "دفتر المحل الذكي لإدارة مبيعات ومخزون المتولي للإلكترونيات",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#344e41",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
