@@ -4,6 +4,14 @@ Arabic RTL inventory, sales, expenses, services, customer management, and offlin
 
 The application is designed for a small electronics shop that sells and installs satellite dishes, cameras, and sound systems. It includes a responsive dashboard for desktop and mobile, a MySQL-compatible database, authenticated tRPC procedures, a PWA shell, local offline storage, and queued synchronization when connectivity returns.
 
+## Live Demo
+
+Open the deployed application here:
+
+**[Almutawaly Electronics — Live Site](https://almutawaly-pxu7mega.manus.space)**
+
+This link is the live full-stack application. GitHub Pages is not used for the live application because this project requires an Express backend, authentication, MySQL, and the synchronization API.
+
 ## What is included
 
 - Arabic RTL dashboard with the Almutawaly Electronics olive/sand visual identity.
